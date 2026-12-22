@@ -17,7 +17,7 @@ concurrency:
 jobs:
   validate:
     name: Validate and build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Ruby 3.3.4 has a prebuilt binary for this runner.
     timeout-minutes: 15
     env:
       JEKYLL_ENV: production

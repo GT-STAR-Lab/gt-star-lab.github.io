@@ -8,11 +8,11 @@ image: /papers/images/2026-liu-eitags.png
 
 authors: Jiazhen Liu, Glen Neville, Jinwoo Park, Sonia Chernova, Harish Ravichandar
 
-year: 2026
+year: 2027
 
-journal: Preprint
+journal: Autonomous Agents and Multi-Agent Systems (AAMAS) (Oral)
 
-ref: Liu et al., Preprint, 2026.
+ref: "Liu et al., AAMAS 2027 (Oral)."
 
 arxiv: "2601.02505"
 
